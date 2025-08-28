@@ -1,0 +1,21 @@
+```python
+import random
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+
+print("Randomly shuffled list:", numbers)
+
+random_num = random.randint(1, 10)
+print("Random number between 1 and 10:", random_num)
+
+choices = ["rock", "paper", "scissors"]
+random_choice = random.choice(choices)
+print("Random choice:", random_choice)
+
+random_float = random.random()
+print("Random float between 0 and 1:", random_float)
+
+random_name = random.choice(["Alice", "Bob", "Charlie", "David"])
+print("Random name:", random_name)
+```
